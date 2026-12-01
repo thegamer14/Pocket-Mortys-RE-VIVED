@@ -148,7 +148,12 @@ public class TournamentDefs
 
 	public static List<RewardData> EventRewards(string id)
 	{
-		List<RewardData> list = new List<RewardData>();
+		List<RewardData> list = RewardData.ParseContent(eventInfoJSON[id]["content"]);
+		if (list.Count > 0)
+		{
+			return list;
+		}
+		List<RewardData> list2 = new List<RewardData>();
 		if (!string.IsNullOrEmpty(eventInfoJSON[id]["rewards"]))
 		{
 			JSONNode jSONNode = JSONNode.Parse(eventInfoJSON[id]["rewards"]);
@@ -158,10 +163,10 @@ public class TournamentDefs
 				string id2 = jSONNode[i]["id"];
 				int asInt = jSONNode[i]["chance"].AsInt;
 				int asInt2 = jSONNode[i]["value"].AsInt;
-				list.Add(new RewardData(type, id2, asInt, asInt2));
+				list2.Add(new RewardData(type, id2, asInt, asInt2));
 			}
 		}
-		return list;
+		return list2;
 	}
 
 	public static string TrainerAssetID(string id)
@@ -238,7 +243,12 @@ public class TournamentDefs
 
 	public static List<RewardData> TrainerRewards(string id)
 	{
-		List<RewardData> list = new List<RewardData>();
+		List<RewardData> list = RewardData.ParseContent(trainerInfoJSON[id]["content"]);
+		if (list.Count > 0)
+		{
+			return list;
+		}
+		List<RewardData> list2 = new List<RewardData>();
 		if (!string.IsNullOrEmpty(trainerInfoJSON[id]["rewards"]))
 		{
 			JSONNode jSONNode = JSONNode.Parse(trainerInfoJSON[id]["rewards"]);
@@ -248,10 +258,10 @@ public class TournamentDefs
 				string id2 = jSONNode[i]["id"];
 				int asInt = jSONNode[i]["chance"].AsInt;
 				int asInt2 = jSONNode[i]["value"].AsInt;
-				list.Add(new RewardData(type, id2, asInt, asInt2));
+				list2.Add(new RewardData(type, id2, asInt, asInt2));
 			}
 		}
-		return list;
+		return list2;
 	}
 
 	public static DialogueData DialogueOrganiser(string id)

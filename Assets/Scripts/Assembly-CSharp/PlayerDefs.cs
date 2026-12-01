@@ -1205,6 +1205,9 @@ public class PlayerDefs
 		case eRewardType.TOURNAMENT_TICKET:
 			App.saveData.tournament.ownedTickets.Add(rewardData.id);
 			break;
+		case eRewardType.COUPON:
+			AddCoupon(rewardData.value, out resultAmount, out resultText);
+			break;
 		}
 		if (!string.IsNullOrEmpty(analyticID) && resultAmount > 0)
 		{

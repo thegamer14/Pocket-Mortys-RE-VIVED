@@ -89,8 +89,19 @@ public class QuestDefs
 
 	public static List<RewardData> Rewards(string id)
 	{
-		List<RewardData> list = new List<RewardData>();
-		string[] array = ((string)infoJSON[id]["rewards"]).Split(new string[1] { ", " }, StringSplitOptions.None);
+		JSONNode jSONNode = infoJSON[id];
+		List<RewardData> list = RewardData.ParseContent(jSONNode["content"], true);
+		if (list.Count > 0)
+		{
+			return list;
+		}
+		List<RewardData> list2 = new List<RewardData>();
+		string text = jSONNode["rewards"];
+		if (string.IsNullOrEmpty(text))
+		{
+			return list2;
+		}
+		string[] array = text.Split(new string[1] { ", " }, StringSplitOptions.None);
 		for (int i = 0; i < array.Length; i++)
 		{
 			string[] array2 = array[i].Split(':');
@@ -98,9 +109,9 @@ public class QuestDefs
 			string id2 = array2[1];
 			int value = ((!string.IsNullOrEmpty(array2[2])) ? int.Parse(array2[2]) : 0);
 			RewardData item = new RewardData(type, id2, 100f, value, true);
-			list.Add(item);
+			list2.Add(item);
 		}
-		return list;
+		return list2;
 	}
 
 	public static bool IsIDActive(string id)

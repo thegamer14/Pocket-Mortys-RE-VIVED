@@ -97,7 +97,7 @@ public class MortyDefs
 
 	public static bool IsNew(string id)
 	{
-		return infoJSON[id]["isnew"].AsBool;
+		return true;
 	}
 
 	public static string AssetID(string id)
@@ -152,7 +152,12 @@ public class MortyDefs
 
 	public static bool IsRare(string id)
 	{
-		return infoJSON[id]["israre"].AsBool;
+		return Division(id) >= 4;
+	}
+
+	public static int Division(string id)
+	{
+		return infoJSON[id]["division"].AsInt;
 	}
 
 	public static string ElementType(string id)

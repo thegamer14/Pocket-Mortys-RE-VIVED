@@ -140,6 +140,10 @@ public class RewardUI : UIBase
 			App.sound.PlaySFX("Audio/SFX/Reward", 0.75f);
 			yield return StartCoroutine(ShowTournamentTicketReward(rewardData, resultText != null));
 			break;
+		case eRewardType.COUPON:
+			App.sound.PlaySFX("Audio/SFX/Reward", 0.75f);
+			yield return StartCoroutine(ShowCouponReward(rewardData, resultText != null));
+			break;
 		}
 		if (resultText != null)
 		{

@@ -7,5 +7,6 @@ public enum eRewardType
 	MORTY = 4,
 	ITEM = 5,
 	TROPHY = 6,
-	TOURNAMENT_TICKET = 7
+	TOURNAMENT_TICKET = 7,
+	COUPON = 8
 }
