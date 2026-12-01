@@ -2,20 +2,27 @@ using System;
 using System.Collections.Generic;
 using BestHTTP;
 using JsonFx.Json;
+using UnityEngine;
 
 public class NetworkDefs
 {
-	public const string ENVIRONMENT = "applecrumble";
+	private const string DEFAULT_ENVIRONMENT = "rat";
 
-	public const string STATIC_ENDPOINT_UNFORMATED = "http://static.bps-pmnet.com/init";
+	private const string DEFAULT_GAME_ENDPOINT_UNFORMATE = "https://{0}.game.bps-pmnet.com";
 
-	public const string GAME_ENDPOINT_UNFORMATE = "https://{0}.game.bps-pmnet.com";
+	public const string SERVER_MESSAGE_ENDPOINT_UNFORMATED = "https://assets.bps-pmnet.com/Status";
+
+	public const string ASSET_BUNDLE_ENDPOINT_UNFORMATED = "https://assets.bps-pmnet.com/Aliases/{0}/{1}";
+
+	public const string CONSENT_SEND_ENDPOINT = "https://newc137.bps-pmnet.com/consent";
+
+	public const string CONSENT_IS_REQUIRED_ENDPOINT = "https://newc137.bps-pmnet.com/is-gdpr";
 
 	public const int MAX_NODE_STATE_SEQUENCE_NUM = 255;
 
 	public const string HEADER_KEY = "X-PMCLIENT";
 
-	public const string HEADER_VALUE = "{0}/v2.0.3";
+	public static string HEADER_VALUE = string.Format("{0}/{1}", Application.platform, Application.version);
 
 	public const int LOAD_BALANCER_FAIL_STATUS_CODE = 503;
 
@@ -155,7 +162,7 @@ public class NetworkDefs
 
 	public const string ES_BATTLE_TURN_RESULT = "battle:turn-result";
 
-	public const string ES_VIDEO_REWARD_RECEIVED = "fyber:reward";
+	public const string ES_VIDEO_REWARD_RECEIVED = "ironsource:reward";
 
 	public const string ES_VIDEO_REWARD_MEESEEK_RECEIVED = "incentive:reward";
 
@@ -163,7 +170,7 @@ public class NetworkDefs
 
 	public static void SetEnvironmentEndPoints()
 	{
-		gameEndPoint = string.Format("https://{0}.game.bps-pmnet.com", "applecrumble");
+		gameEndPoint = string.Format("https://{0}.game.bps-pmnet.com", "rat");
 	}
 
 	public static eErrorType ParseHTTPResponse<eErrorType, ResponseType>(NetworkHTTPRequest request, NetworkHTTPResponse response, out ResponseType responseObject) where eErrorType : struct, IConvertible where ResponseType : class

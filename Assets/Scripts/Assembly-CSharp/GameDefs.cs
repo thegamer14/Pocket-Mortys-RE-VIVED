@@ -1,6 +1,6 @@
 public class GameDefs
 {
-	public const string kVersion = "v2.0.3";
+	public const string kVersion = "v2.41.0";
 
 	public const float kNodeSize = 1f;
 

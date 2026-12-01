@@ -55,7 +55,7 @@ public class NetworkHTTP : MonoBehaviour
 		{
 			RequestHandler(netRequest, response, responseHandler);
 		});
-		netRequest.request.AddHeader("X-PMCLIENT", string.Format("{0}/v2.0.3", Application.platform));
+		netRequest.request.AddHeader(NetworkDefs.HEADER_KEY, NetworkDefs.HEADER_VALUE);
 		netRequest.request.EnableSafeReadOnUnknownContentLength = true;
 		if (hTTPMethods == HTTPMethods.Post)
 		{

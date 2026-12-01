@@ -100,7 +100,7 @@ public class MPUserSignInState : StateBase
 	private void UISignInBtnHandler()
 	{
 		_userSignInUI.SetStateConnecting();
-		App.net.session.Connect(App.saveData.multiplayer.secretID, delegate(eNetSessionConnectError error)
+		App.net.session.Connect(App.saveData.multiplayer.secretID, null, delegate(eNetSessionConnectError error)
 		{
 			switch (error)
 			{

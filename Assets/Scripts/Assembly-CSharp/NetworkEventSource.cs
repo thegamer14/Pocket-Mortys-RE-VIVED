@@ -71,7 +71,7 @@ public class NetworkEventSource : MonoBehaviour
 			Close();
 		}
 		_eventSource = new EventSource(new Uri(sourceURI));
-		_eventSource.InternalRequest.SetHeader("X-PMCLIENT", string.Format("{0}/v2.0.3", Application.platform));
+		_eventSource.InternalRequest.SetHeader(NetworkDefs.HEADER_KEY, NetworkDefs.HEADER_VALUE);
 		AddEvents(_eventSource);
 		_eventSource.Open();
 	}

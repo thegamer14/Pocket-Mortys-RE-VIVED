@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 
 [Serializable]
 public class ESStartResponse
@@ -10,4 +11,6 @@ public class ESStartResponse
 	public float ping_interval;
 
 	public float keep_alive;
+
+	public Dictionary<string, object>[] worlds;
 }

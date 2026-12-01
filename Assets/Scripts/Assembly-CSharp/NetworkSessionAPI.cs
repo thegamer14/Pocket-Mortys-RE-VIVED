@@ -87,8 +87,8 @@ public class NetworkSessionAPI : MonoBehaviour
 	{
 		DebugLog("GetServerMessage()");
 		NetworkHTTPRequest networkHTTPRequest = new NetworkHTTPRequest();
-		networkHTTPRequest.endPoint = "http://static.bps-pmnet.com/init";
-		networkHTTPRequest.path = string.Format("{0}.json", "applecrumble");
+		networkHTTPRequest.endPoint = "https://assets.bps-pmnet.com/Status";
+		networkHTTPRequest.path = string.Format("{0}.json", "rat");
 		App.net.http.Request(networkHTTPRequest, delegate(NetworkHTTPRequest request, NetworkHTTPResponse response)
 		{
 			ServerMessageResponse responseObject = null;
@@ -102,7 +102,7 @@ public class NetworkSessionAPI : MonoBehaviour
 		});
 	}
 
-	public void Connect(string secretId, Action<eNetSessionConnectError> callback = null)
+	public void Connect(string secretId, string consentId, Action<eNetSessionConnectError> callback = null)
 	{
 		DebugLog(string.Format("Connect(secretId: {0})", secretId));
 		Disconnect(eNetSessionDisconnectType.PRE_CONNECT);
@@ -111,7 +111,8 @@ public class NetworkSessionAPI : MonoBehaviour
 		networkHTTPRequest.path = "/user/login";
 		networkHTTPRequest.postData = new
 		{
-			secret = secretId
+			secret = secretId,
+			consent_identifier = consentId
 		};
 		App.net.http.Request(networkHTTPRequest, delegate(NetworkHTTPRequest request, NetworkHTTPResponse response)
 		{

@@ -1,3 +1,4 @@
+using UnityEngine;
 using UnityEngine.UI;
 
 public class SettingsUI : UIBase
@@ -69,7 +70,7 @@ public class SettingsUI : UIBase
 		_title.text = TextDefs.SETTINGS_TITLE;
 		_sfxLabel.text = TextDefs.SETTINGS_SFX_SLIDER;
 		_musicLabel.text = TextDefs.SETTINGS_MUSIC_SLIDER;
-		_version.text = "v2.0.3";
+		_version.text = "v" + Application.version;
 		_deleteCampaignBtnTitle.text = TextDefs.SETTINGS_BTN_DELETE;
 		_deleteMultiplayerBtnTitle.text = MPTextDefs.MP_SETTINGS_BTN_DELETE;
 		_supportBtnTitle.text = TextDefs.SETTINGS_BTN_EMAIL_SUPPORT;

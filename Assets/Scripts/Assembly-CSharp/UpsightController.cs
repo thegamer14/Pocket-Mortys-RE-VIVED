@@ -165,7 +165,7 @@ public class UpsightController : MonoBehaviour
 		}
 		DebugLog("Sending Device Information");
 		Dictionary<string, string> dictionary = new Dictionary<string, string>();
-		dictionary.Add("v_maj", "v2.0.3");
+		dictionary.Add("v_maj", "v" + Application.version);
 		KontagentBinding.sendDeviceInformation(dictionary);
 		AttemptUpsightConnection();
 		Upsight.registerForPushNotifications();
@@ -338,7 +338,7 @@ public class UpsightController : MonoBehaviour
 			KontagentBinding.startSession(_kAndroidUpsightAnalyticsKey, TestDefs.USE_UPSIGHT_ANALYTICS_ANDROID_QA_KEY);
 			DebugLog("Sending Device Information");
 			Dictionary<string, string> dictionary = new Dictionary<string, string>();
-			dictionary.Add("v_maj", "v2.0.3");
+			dictionary.Add("v_maj", "v" + Application.version);
 			KontagentBinding.sendDeviceInformation(dictionary);
 			if (enableDebug)
 			{

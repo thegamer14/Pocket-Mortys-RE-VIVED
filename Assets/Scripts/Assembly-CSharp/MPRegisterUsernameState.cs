@@ -81,7 +81,7 @@ public class MPRegisterUsernameState : StateBase
 	private void Register()
 	{
 		_userRegisterUI.SetStateConnecting();
-		App.net.player.Register(MPSharedStateInfo.registrationInfo.username, MPSharedStateInfo.registrationInfo.avatarID, MPSharedStateInfo.registrationInfo.mortyIDs, delegate(eRegisterFailedError error)
+		App.net.player.Register(MPSharedStateInfo.registrationInfo.username, MPSharedStateInfo.registrationInfo.avatarID, delegate(eRegisterFailedError error)
 		{
 			if (error == eRegisterFailedError.NONE)
 			{
@@ -117,7 +117,7 @@ public class MPRegisterUsernameState : StateBase
 	private void ConnectToSession()
 	{
 		_userRegisterUI.SetStateConnecting();
-		App.net.session.Connect(App.saveData.multiplayer.secretID, delegate(eNetSessionConnectError error)
+		App.net.session.Connect(App.saveData.multiplayer.secretID, null, delegate(eNetSessionConnectError error)
 		{
 			switch (error)
 			{

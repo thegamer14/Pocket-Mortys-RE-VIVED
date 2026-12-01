@@ -1046,7 +1046,7 @@ public class SaveDataController : MonoBehaviour
 	{
 		string text = MyEscapeURL("Pocket Mortys Support");
 		string text2 = "If you're experiencing an issue with Pocket Mortys, please describe the problem in as much detail as possible in this space and send this email on. Thanks!\n\n\n\n\n-----DO NOT EDIT BELOW THIS LINE-----\n\n";
-		string text3 = string.Concat("Device Name: ", SystemInfo.deviceName, "\nDevice Model: ", SystemInfo.deviceModel, "\n Device Type: ", SystemInfo.deviceType, "\n Operation System: ", SystemInfo.operatingSystem, "\n Memory Size: ", SystemInfo.systemMemorySize, "\n App Version: v2.0.3\n\n");
+		string text3 = string.Concat("Device Name: ", SystemInfo.deviceName, "\nDevice Model: ", SystemInfo.deviceModel, "\n Device Type: ", SystemInfo.deviceType, "\n Operation System: ", SystemInfo.operatingSystem, "\n Memory Size: ", SystemInfo.systemMemorySize, "\n App Version: ", Application.version, "\n\n");
 		string text4 = "Cloud Container:\n\n" + DeserializeFileToString("CloudContainer.dat") + "\n\n";
 		string text5 = "---- END ----";
 		string text6 = MyEscapeURL(text2 + text3 + text4 + text5);

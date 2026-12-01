@@ -39,7 +39,7 @@ public class NetworkPlayerAPI : MonoBehaviour
 	public void Connected()
 	{
 		DebugLog("Connected()");
-		App.net.session.On("fyber:reward", VideoRewardReceivedHandler);
+		App.net.session.On("ironsource:reward", VideoRewardReceivedHandler);
 		App.net.session.On("incentive:reward", VideoRewardMeeseekReceivedHandler);
 		App.net.session.On("challenge:complete", ChallengeCompleteHandler);
 	}
@@ -47,7 +47,7 @@ public class NetworkPlayerAPI : MonoBehaviour
 	public void Disconnected()
 	{
 		DebugLog("Disconnected()");
-		App.net.session.Off("fyber:reward", VideoRewardReceivedHandler);
+		App.net.session.Off("ironsource:reward", VideoRewardReceivedHandler);
 		App.net.session.Off("incentive:reward", VideoRewardMeeseekReceivedHandler);
 		App.net.session.Off("challenge:complete", ChallengeCompleteHandler);
 		data = null;
@@ -58,9 +58,9 @@ public class NetworkPlayerAPI : MonoBehaviour
 		return !string.IsNullOrEmpty(App.saveData.multiplayer.secretID);
 	}
 
-	public void Register(string username, string playerAvatarID, List<string> mortyIDs, Action<eRegisterFailedError> callback)
+	public void Register(string username, string playerAvatarID, Action<eRegisterFailedError> callback)
 	{
-		DebugLog(string.Format("Register(username: {0}, playerAvatarID: {1}, mortyIDs: {2})", username, playerAvatarID, mortyIDs.ToStringElements()));
+		DebugLog(string.Format("Register(username: {0}, playerAvatarID: {1})", username, playerAvatarID));
 		List<string> sPAvatarsToMigrate = GetSPAvatarsToMigrate();
 		sPAvatarsToMigrate.Remove(playerAvatarID);
 		sPAvatarsToMigrate.Insert(0, playerAvatarID);
@@ -69,8 +69,7 @@ public class NetworkPlayerAPI : MonoBehaviour
 		networkHTTPRequest.postData = new
 		{
 			username = username,
-			player_avatar_ids = sPAvatarsToMigrate,
-			morty_ids = mortyIDs.ToArray()
+			player_avatar_ids = sPAvatarsToMigrate
 		};
 		App.net.http.Request(networkHTTPRequest, delegate(NetworkHTTPRequest request, NetworkHTTPResponse response)
 		{
