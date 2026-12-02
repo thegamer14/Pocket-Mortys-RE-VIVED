@@ -1,0 +1,155 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!213 &21300000
+Sprite:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: front
+  m_Rect:
+    serializedVersion: 2
+    x: 4.0761204
+    y: 0
+    width: 287.84778
+    height: 649.9239
+  m_Offset: {x: 2.4999905, y: 0.03805542}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 100.0
+  m_Pivot: {x: 0.5086851, y: 0.50005853}
+  m_Extrude: 1
+  m_IsPolygon: 0
+  m_AtlasName:
+  m_PackingTag:
+  m_RD:
+    texture: {fileID: 2800000, guid: 641f397166244a699cc4b39b7d300576, type: 3}
+    alphaTexture: {fileID: 0}
+    vertices:
+    - serializedVersion: 2
+      pos: {x: 1.395, y: 1.85, z: 0}
+    - serializedVersion: 2
+      pos: {x: 1.315, y: 1.45, z: 0}
+    - serializedVersion: 2
+      pos: {x: 1.385, y: 1.66, z: 0}
+    - serializedVersion: 2
+      pos: {x: 1.185, y: 2.6, z: 0}
+    - serializedVersion: 2
+      pos: {x: 1.085, y: 1.09, z: 0}
+    - serializedVersion: 2
+      pos: {x: 1.065, y: 2.79, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.775, y: 3.08, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.765, y: 0.59, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.625, y: 3.15, z: 0}
+    - serializedVersion: 2
+      pos: {x: 1.215, y: -0.59, z: 0}
+    - serializedVersion: 2
+      pos: {x: 1.325, y: -0.93, z: 0}
+    - serializedVersion: 2
+      pos: {x: 1.355, y: -0.75, z: 0}
+    - serializedVersion: 2
+      pos: {x: 1.155, y: -0.58, z: 0}
+    - serializedVersion: 2
+      pos: {x: 1.155, y: -1.45, z: 0}
+    - serializedVersion: 2
+      pos: {x: 1.125, y: -2.8, z: 0}
+    - serializedVersion: 2
+      pos: {x: 1.045, y: -2.8, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.925, y: 0.24, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.925, y: -3.2, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.925, y: -3.25, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.245, y: 3.21, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.105, y: -3.25, z: 0}
+    - serializedVersion: 2
+      pos: {x: -0.025, y: 3.25, z: 0}
+    - serializedVersion: 2
+      pos: {x: -0.115, y: -2.74, z: 0}
+    - serializedVersion: 2
+      pos: {x: -0.155, y: -3.25, z: 0}
+    - serializedVersion: 2
+      pos: {x: -0.235, y: 3.25, z: 0}
+    - serializedVersion: 2
+      pos: {x: -0.365, y: 3.23, z: 0}
+    - serializedVersion: 2
+      pos: {x: -0.725, y: 3.08, z: 0}
+    - serializedVersion: 2
+      pos: {x: -0.775, y: 0.39, z: 0}
+    - serializedVersion: 2
+      pos: {x: -0.815, y: 0.22, z: 0}
+    - serializedVersion: 2
+      pos: {x: -0.855, y: -0.04, z: 0}
+    - serializedVersion: 2
+      pos: {x: -0.875, y: -0.22, z: 0}
+    - serializedVersion: 2
+      pos: {x: -0.905, y: -3.25, z: 0}
+    - serializedVersion: 2
+      pos: {x: -0.985, y: -0.44, z: 0}
+    - serializedVersion: 2
+      pos: {x: -1.035, y: -2.99, z: 0}
+    - serializedVersion: 2
+      pos: {x: -1.135, y: -0.54, z: 0}
+    - serializedVersion: 2
+      pos: {x: -1.155, y: -2.95, z: 0}
+    - serializedVersion: 2
+      pos: {x: -1.185, y: -0.87, z: 0}
+    - serializedVersion: 2
+      pos: {x: -1.205, y: -2.93, z: 0}
+    - serializedVersion: 2
+      pos: {x: -1.235, y: -1.21, z: 0}
+    - serializedVersion: 2
+      pos: {x: -1.295, y: -2.88, z: 0}
+    - serializedVersion: 2
+      pos: {x: -1.355, y: -1.66, z: 0}
+    - serializedVersion: 2
+      pos: {x: -1.405, y: -2.74, z: 0}
+    - serializedVersion: 2
+      pos: {x: -1.425, y: -2.43, z: 0}
+    - serializedVersion: 2
+      pos: {x: 1.415, y: -2.2, z: 0}
+    - serializedVersion: 2
+      pos: {x: 1.405, y: -2.52, z: 0}
+    - serializedVersion: 2
+      pos: {x: 1.415, y: -2.45, z: 0}
+    - serializedVersion: 2
+      pos: {x: 1.395, y: -2.11, z: 0}
+    - serializedVersion: 2
+      pos: {x: 1.275, y: -2.68, z: 0}
+    - serializedVersion: 2
+      pos: {x: 1.265, y: -1.96, z: 0}
+    - serializedVersion: 2
+      pos: {x: -0.885, y: 3.0, z: 0}
+    - serializedVersion: 2
+      pos: {x: -1.025, y: 0.54, z: 0}
+    - serializedVersion: 2
+      pos: {x: -1.085, y: 2.76, z: 0}
+    - serializedVersion: 2
+      pos: {x: -1.115, y: 2.63, z: 0}
+    - serializedVersion: 2
+      pos: {x: -1.185, y: 0.73, z: 0}
+    - serializedVersion: 2
+      pos: {x: -1.275, y: 2.16, z: 0}
+    - serializedVersion: 2
+      pos: {x: -1.375, y: 1.13, z: 0}
+    - serializedVersion: 2
+      pos: {x: -1.395, y: 1.95, z: 0}
+    - serializedVersion: 2
+      pos: {x: -1.465, y: 1.8, z: 0}
+    - serializedVersion: 2
+      pos: {x: -1.465, y: 1.54, z: 0}
+    indices: 3a00390037003800370039003600370038003500370036003400350036003200350034003300320034003100320033001b00320031001a001b0031000e000d002f0030002f000d002e002f0030002c002f002e002b002c002e002d002c002b002a00280029002700290028002600270028002500270026002400250026002300250024002200230024002100230022002000210022001f00210020001e001f00200017001f001e001d0017001e001c0017001d001b0017001c001a0017001b00190017001a001800170019001500170018001600170015001400160015001300140015001200140013000800120013000700120008001000120007001100120010000f00110010000c000f0010000e000f000c000d000e000c000a000d000c0009000a000c000b000a000900080006000700040007000600050004000600030004000500010004000300000001000300020001000000
+    textureRect:
+      serializedVersion: 2
+      x: 4.0761204
+      y: 0
+      width: 287.84778
+      height: 649.9239
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: -1.0, y: -1.0}
+    settingsRaw: 64
+    uvTransform: {x: 100.0, y: 150.5, z: 100.0, w: 325.0}

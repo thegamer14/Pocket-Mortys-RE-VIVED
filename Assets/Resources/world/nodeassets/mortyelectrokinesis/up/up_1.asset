@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!213 &21300000
+Sprite:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: up_1
+  m_Rect:
+    serializedVersion: 2
+    x: 21.012913
+    y: 2.026751
+    width: 82.96034
+    height: 119.96034
+  m_Offset: {x: 0.50691605, y: 18.993078}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 100.0
+  m_Pivot: {x: 0.50611037, y: 0.658328}
+  m_Extrude: 1
+  m_IsPolygon: 0
+  m_AtlasName:
+  m_PackingTag:
+  m_RD:
+    texture: {fileID: 2800000, guid: 3710e1270aa945aebc1d9df049016ab0, type: 3}
+    alphaTexture: {fileID: 0}
+    vertices:
+    - serializedVersion: 2
+      pos: {x: 0.41, y: 0.22, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.35, y: -0.57, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.41, y: -0.31, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.29, y: 0.41, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.18, y: -0.79, z: 0}
+    - serializedVersion: 2
+      pos: {x: -0.07, y: 0.41, z: 0}
+    - serializedVersion: 2
+      pos: {x: -0.18, y: -0.79, z: 0}
+    - serializedVersion: 2
+      pos: {x: -0.31, y: -0.61, z: 0}
+    - serializedVersion: 2
+      pos: {x: -0.39, y: 0.36, z: 0}
+    - serializedVersion: 2
+      pos: {x: -0.42, y: 0.1, z: 0}
+    - serializedVersion: 2
+      pos: {x: -0.42, y: -0.34, z: 0}
+    indices: 0a0009000700080007000900050007000800060007000500040006000500030004000500010004000300000001000300020001000000
+    textureRect:
+      serializedVersion: 2
+      x: 21.012913
+      y: 2.026751
+      width: 82.96034
+      height: 119.96034
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: -1.0, y: -1.0}
+    settingsRaw: 64
+    uvTransform: {x: 100.0, y: 63.0, z: 100.0, w: 81.0}

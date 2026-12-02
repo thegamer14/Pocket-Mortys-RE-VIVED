@@ -1,0 +1,121 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!213 &21300000
+Sprite:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: front
+  m_Rect:
+    serializedVersion: 2
+    x: 36.026752
+    y: 0
+    width: 227.89714
+    height: 650.0
+  m_Offset: {x: 0.024677277, y: 0}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 100.0
+  m_Pivot: {x: 0.5001083, y: 0.5}
+  m_Extrude: 1
+  m_IsPolygon: 0
+  m_AtlasName:
+  m_PackingTag:
+  m_RD:
+    texture: {fileID: 2800000, guid: fcec487dc6b346ffb81ce3cc2ccf4b76, type: 3}
+    alphaTexture: {fileID: 0}
+    vertices:
+    - serializedVersion: 2
+      pos: {x: -1.14, y: 1.91, z: 0}
+    - serializedVersion: 2
+      pos: {x: -1.04, y: 1.31, z: 0}
+    - serializedVersion: 2
+      pos: {x: -0.99, y: 2.31, z: 0}
+    - serializedVersion: 2
+      pos: {x: -1.14, y: 1.66, z: 0}
+    - serializedVersion: 2
+      pos: {x: -0.96, y: 2.7, z: 0}
+    - serializedVersion: 2
+      pos: {x: -1.04, y: 2.42, z: 0}
+    - serializedVersion: 2
+      pos: {x: -1.06, y: 2.67, z: 0}
+    - serializedVersion: 2
+      pos: {x: -1.14, y: 2.6, z: 0}
+    - serializedVersion: 2
+      pos: {x: -1.14, y: 2.48, z: 0}
+    - serializedVersion: 2
+      pos: {x: -0.87, y: 0.53, z: 0}
+    - serializedVersion: 2
+      pos: {x: -0.89, y: 0.08, z: 0}
+    - serializedVersion: 2
+      pos: {x: -0.88, y: -1.73, z: 0}
+    - serializedVersion: 2
+      pos: {x: -0.56, y: 2.73, z: 0}
+    - serializedVersion: 2
+      pos: {x: -0.78, y: -2.71, z: 0}
+    - serializedVersion: 2
+      pos: {x: -0.68, y: -2.69, z: 0}
+    - serializedVersion: 2
+      pos: {x: -0.9, y: 0.73, z: 0}
+    - serializedVersion: 2
+      pos: {x: -1.05, y: 0.94, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.66, y: 3.14, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.92, y: 2.28, z: 0}
+    - serializedVersion: 2
+      pos: {x: 1.03, y: 2.85, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.87, y: 1.16, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.63, y: 0.9, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.52, y: -2.7, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.59, y: -2.71, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.49, y: -3.25, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.32, y: 3.25, z: 0}
+    - serializedVersion: 2
+      pos: {x: -0.34, y: 3.25, z: 0}
+    - serializedVersion: 2
+      pos: {x: -0.47, y: 3.22, z: 0}
+    - serializedVersion: 2
+      pos: {x: -0.69, y: -3.01, z: 0}
+    - serializedVersion: 2
+      pos: {x: -0.69, y: -3.25, z: 0}
+    - serializedVersion: 2
+      pos: {x: 1.04, y: 2.15, z: 0}
+    - serializedVersion: 2
+      pos: {x: 1.14, y: 1.61, z: 0}
+    - serializedVersion: 2
+      pos: {x: 1.14, y: 1.95, z: 0}
+    - serializedVersion: 2
+      pos: {x: 1.02, y: 1.26, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.86, y: -0.19, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.85, y: -1.92, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.86, y: -1.65, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.83, y: 0.5, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.8, y: -2.55, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.76, y: -2.63, z: 0}
+    - serializedVersion: 2
+      pos: {x: -0.91, y: -2.16, z: 0}
+    - serializedVersion: 2
+      pos: {x: -0.91, y: -2.42, z: 0}
+    indices: 290028000d000b000d00280009000d000b001700150027002500270015002600270025002300260025002200230025002400230022001400120021001e00210012001f0021001e0020001f001e001d001c0018000e0018001c000c0018000e001b0018000c001a0018001b00190018001a00110018001900160018001100150016001100170016001500140015001100120014001100130012001100100001000f0002000f00010004000f0002000c000f00040009000f000c000d0009000c000e000d000c000b000a000900080007000500060005000700040005000600020005000400030000000100020001000000
+    textureRect:
+      serializedVersion: 2
+      x: 36.026752
+      y: 0
+      width: 227.89714
+      height: 650.0
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: -1.0, y: -1.0}
+    settingsRaw: 64
+    uvTransform: {x: 100.0, y: 150.0, z: 100.0, w: 325.0}

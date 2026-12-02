@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!213 &21300000
+Sprite:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: icon
+  m_Rect:
+    serializedVersion: 2
+    x: 0.076120496
+    y: 3.026751
+    width: 89.84776
+    height: 83.89713
+  m_Offset: {x: -2.026558e-06, y: 0.024682522}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 100.0
+  m_Pivot: {x: 0.49999997, y: 0.5002942}
+  m_Extrude: 1
+  m_IsPolygon: 0
+  m_AtlasName:
+  m_PackingTag:
+  m_RD:
+    texture: {fileID: 2800000, guid: 1d9bd75d317d48dfa675e6eb16e3f0bf, type: 3}
+    alphaTexture: {fileID: 0}
+    vertices:
+    - serializedVersion: 2
+      pos: {x: -0.39, y: 0.39, z: 0}
+    - serializedVersion: 2
+      pos: {x: -0.36, y: -0.06, z: 0}
+    - serializedVersion: 2
+      pos: {x: -0.31, y: 0.42, z: 0}
+    - serializedVersion: 2
+      pos: {x: -0.4, y: -0.04, z: 0}
+    - serializedVersion: 2
+      pos: {x: -0.42, y: -0.04, z: 0}
+    - serializedVersion: 2
+      pos: {x: -0.45, y: 0.23, z: 0}
+    - serializedVersion: 2
+      pos: {x: -0.45, y: -0.01, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.45, y: 0.22, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.4, y: -0.42, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.45, y: -0.36, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.28, y: 0.42, z: 0}
+    - serializedVersion: 2
+      pos: {x: -0.24, y: -0.42, z: 0}
+    - serializedVersion: 2
+      pos: {x: -0.38, y: -0.07, z: 0}
+    - serializedVersion: 2
+      pos: {x: -0.42, y: -0.24, z: 0}
+    - serializedVersion: 2
+      pos: {x: -0.45, y: -0.11, z: 0}
+    - serializedVersion: 2
+      pos: {x: -0.45, y: -0.13, z: 0}
+    indices: 0f000e000d000c000d000e000b000d000c0001000b000c0002000b0001000a000b00020008000b000a00070008000a00090008000700060005000400000004000500030004000000010003000000020001000000
+    textureRect:
+      serializedVersion: 2
+      x: 0.076120496
+      y: 3.026751
+      width: 89.84776
+      height: 83.89713
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: -1.0, y: -1.0}
+    settingsRaw: 64
+    uvTransform: {x: 100.0, y: 45.0, z: 100.0, w: 45.0}

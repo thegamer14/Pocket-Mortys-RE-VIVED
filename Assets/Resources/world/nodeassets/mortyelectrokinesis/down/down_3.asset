@@ -1,0 +1,79 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!213 &21300000
+Sprite:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: down_3
+  m_Rect:
+    serializedVersion: 2
+    x: 13.042908
+    y: 2.026751
+    width: 102.92081
+    height: 133.89713
+  m_Offset: {x: -1.5033112, y: 12.024687}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 100.0
+  m_Pivot: {x: 0.48539352, y: 0.5898054}
+  m_Extrude: 1
+  m_IsPolygon: 0
+  m_AtlasName:
+  m_PackingTag:
+  m_RD:
+    texture: {fileID: 2800000, guid: 223689eb446c43a29bd23ca495db67c1, type: 3}
+    alphaTexture: {fileID: 0}
+    vertices:
+    - serializedVersion: 2
+      pos: {x: 0.39, y: 0.3, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.41, y: 0.17, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.39, y: 0.3, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.37, y: 0.29, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.36, y: 0.17, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.35, y: 0.27, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.35, y: 0.2, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.47, y: 0.3, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.47, y: 0.17, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.49, y: 0.15, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.53, y: 0, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.53, y: 0.14, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.41, y: 0.15, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.37, y: -0.64, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.23, y: -0.79, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.36, y: 0.55, z: 0}
+    - serializedVersion: 2
+      pos: {x: -0.19, y: -0.79, z: 0}
+    - serializedVersion: 2
+      pos: {x: -0.36, y: 0.55, z: 0}
+    - serializedVersion: 2
+      pos: {x: -0.37, y: -0.66, z: 0}
+    - serializedVersion: 2
+      pos: {x: -0.5, y: 0.34, z: 0}
+    - serializedVersion: 2
+      pos: {x: -0.5, y: -0.31, z: 0}
+    indices: 1400130012001100120013001000120011000f00100011000e0010000f0005000e000f0006000e000500030005000f00000003000f00020000000f000e0006000d0004000d00060001000d0004000c000d0001000a000d000c0009000a000c000b000a000900020007000100080001000700060005000400030004000500010004000300000001000300020001000000
+    textureRect:
+      serializedVersion: 2
+      x: 13.042908
+      y: 2.026751
+      width: 102.92081
+      height: 133.89713
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: -1.0, y: -1.0}
+    settingsRaw: 64
+    uvTransform: {x: 100.0, y: 63.0, z: 100.0, w: 81.0}
