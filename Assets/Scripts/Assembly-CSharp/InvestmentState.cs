@@ -80,13 +80,13 @@ public class InvestmentState : StateBase
 	private void RefreshServerTimestamp()
 	{
 		int num = UnityEngine.Random.Range(0, 999999999);
-		StartCoroutine(TimeServer.GetServerTimeJSONURL(string.Format("http://www.adultswim.com/videos/api/v1/_server_time?a=pm_{0}", num), "utc_timestamp"));
+		StartCoroutine(TimeServer.GetServerTimeJSONURL(string.Format("https://newc137.bps-pmnet.com/time?a=pm_{0}", num), "utc_timestamp"));
 	}
 
 	private IEnumerator BeginInvestmentServerCheck()
 	{
 		int urlRandomizer = UnityEngine.Random.Range(0, 999999999);
-		CoroutineWithData cd = new CoroutineWithData(this, TimeServer.GetServerTimeJSONURL(string.Format("http://www.adultswim.com/videos/api/v1/_server_time?a=pm_{0}", urlRandomizer), "utc_timestamp"));
+		CoroutineWithData cd = new CoroutineWithData(this, TimeServer.GetServerTimeJSONURL(string.Format("https://newc137.bps-pmnet.com/time?a=pm_{0}", urlRandomizer), "utc_timestamp"));
 		yield return cd.coroutine;
 		double timestamp = Convert.ToDouble(cd.result);
 		if (timestamp > -1.0)
@@ -106,7 +106,7 @@ public class InvestmentState : StateBase
 	private IEnumerator ViewResultsServerCheck()
 	{
 		int urlRandomizer = UnityEngine.Random.Range(0, 999999999);
-		CoroutineWithData cd = new CoroutineWithData(this, TimeServer.GetServerTimeJSONURL(string.Format("http://www.adultswim.com/videos/api/v1/_server_time?a=pm_{0}", urlRandomizer), "utc_timestamp"));
+		CoroutineWithData cd = new CoroutineWithData(this, TimeServer.GetServerTimeJSONURL(string.Format("https://newc137.bps-pmnet.com/time?a=pm_{0}", urlRandomizer), "utc_timestamp"));
 		yield return cd.coroutine;
 		double timestamp = Convert.ToDouble(cd.result);
 		if (timestamp > -1.0)

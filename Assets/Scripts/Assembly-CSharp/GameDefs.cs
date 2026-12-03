@@ -20,7 +20,7 @@ public class GameDefs
 
 	public const float kDisobeyTextReadDelay = 4f;
 
-	public const string kServerTimeURL = "http://www.adultswim.com/videos/api/v1/_server_time?a=pm_{0}";
+	public const string kServerTimeURL = "https://newc137.bps-pmnet.com/time?a=pm_{0}";
 
 	public const string APP_STORE_URL = "http://hyperurl.co/zrn5s4";
 

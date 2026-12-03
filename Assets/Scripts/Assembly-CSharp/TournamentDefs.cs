@@ -325,7 +325,7 @@ public class TournamentDefs
 	public static IEnumerator GetTimestampCountdownServer(MonoBehaviour owner)
 	{
 		int urlRandomizer = UnityEngine.Random.Range(0, 999999999);
-		CoroutineWithData cd = new CoroutineWithData(owner, TimeServer.GetServerTimeJSONURL(string.Format("http://www.adultswim.com/videos/api/v1/_server_time?a=pm_{0}", urlRandomizer), "utc_timestamp"));
+		CoroutineWithData cd = new CoroutineWithData(owner, TimeServer.GetServerTimeJSONURL(string.Format("https://newc137.bps-pmnet.com/time?a=pm_{0}", urlRandomizer), "utc_timestamp"));
 		yield return cd.coroutine;
 		double serverTime = Convert.ToDouble(cd.result);
 		double targetTime = App.saveData.tournament.timestamp + 86400.0;

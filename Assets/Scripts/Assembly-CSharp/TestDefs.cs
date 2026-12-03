@@ -75,7 +75,7 @@ public class TestDefs
 
 	public static bool MP_DEBUG_SPAWN_POINTS;
 
-	public static bool MP_DISABLE_MULTIPLAYER_BADGE_REQ;
+	public static bool MP_DISABLE_MULTIPLAYER_BADGE_REQ = true;
 
 	public static bool MP_DISABLE_DIMENSION_LEVEL_LOCKS;
 
