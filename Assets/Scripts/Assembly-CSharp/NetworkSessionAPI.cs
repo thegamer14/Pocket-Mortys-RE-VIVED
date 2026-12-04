@@ -238,6 +238,7 @@ public class NetworkSessionAPI : MonoBehaviour
 
 	private IEnumerator SendRepeatingPingCo(string url, float interval, bool skipInterval = false)
 	{
+		UnityEngine.Debug.Log("[NetSession] SendRepeatingPingCo START url=" + url + " interval=" + interval + " skipFirst=" + skipInterval);
 		_pingUrl = url;
 		_pingInterval = interval;
 		float currentInterval = ((!skipInterval) ? interval : 0f);
@@ -245,10 +246,12 @@ public class NetworkSessionAPI : MonoBehaviour
 		{
 			yield return new WaitForSeconds(currentInterval);
 			currentInterval = interval;
+			UnityEngine.Debug.Log("[NetSession] ping tick url=" + url);
 			StartCoroutine(SendPingCo(0f, url, "DEFAULT", delegate(bool success)
 			{
 				if (!success)
 				{
+					UnityEngine.Debug.LogWarning("[NetSession] ping failed, retrying in " + (currentInterval / 4f) + "s");
 					StartCoroutine(SendPingCo(currentInterval / 4f, url));
 				}
 			}));
@@ -272,6 +275,7 @@ public class NetworkSessionAPI : MonoBehaviour
 		};
 		App.net.http.Request(requestDesc, delegate(NetworkHTTPRequest request, NetworkHTTPResponse response)
 		{
+			UnityEngine.Debug.Log("[NetSession] SendPingCo callback success=" + ((response != null) ? response.isSuccess.ToString() : "null-response") + " code=" + ((response != null) ? response.responseCode.ToString() : "-1") + " url=" + url);
 			if (callback != null)
 			{
 				callback(response != null && response.isSuccess);
@@ -281,6 +285,7 @@ public class NetworkSessionAPI : MonoBehaviour
 
 	public void StopPingCoroutine()
 	{
+		UnityEngine.Debug.Log("[NetSession] StopPingCoroutine (StopAllCoroutines)");
 		StopAllCoroutines();
 	}
 
@@ -395,6 +400,7 @@ public class NetworkSessionAPI : MonoBehaviour
 	{
 		if (NetworkTestDefs.DEBUG_SESSION_API)
 		{
+			UnityEngine.Debug.Log("[NetSession] " + str);
 		}
 	}
 }

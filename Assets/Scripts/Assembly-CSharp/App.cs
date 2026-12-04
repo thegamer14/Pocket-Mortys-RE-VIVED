@@ -229,6 +229,7 @@ public class App : MonoBehaviour
 
 	private void NetSessionDisconnectedHandler(eNetSessionDisconnectType disconnectType)
 	{
+		UnityEngine.Debug.Log("[App] NetSessionDisconnectedHandler type=" + disconnectType + " redirect=" + redirectOnMPSessionDisconnect);
 		if (redirectOnMPSessionDisconnect)
 		{
 			redirectOnMPSessionDisconnect = false;

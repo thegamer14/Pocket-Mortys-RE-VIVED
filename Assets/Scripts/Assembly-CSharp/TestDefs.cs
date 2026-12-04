@@ -9,7 +9,7 @@ public class TestDefs
 
 	public static bool DEBUG_SAVE_CONTROLLER;
 
-	public static bool DEBUG_STATE_CONTROLLER;
+	public static bool DEBUG_STATE_CONTROLLER = true;
 
 	public static bool DEBUG_IAP_CONTROLLER;
 

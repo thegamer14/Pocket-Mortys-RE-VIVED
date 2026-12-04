@@ -84,6 +84,7 @@ public class NetworkController : MonoBehaviour
 	{
 		if (NetworkTestDefs.DEBUG_CONTROLLER)
 		{
+			UnityEngine.Debug.Log("[NetCtrl] " + str);
 		}
 	}
 }

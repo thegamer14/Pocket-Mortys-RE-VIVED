@@ -167,6 +167,7 @@ public class UILayer : MonoBehaviour
 
 	public void ShowLoadingScreen(bool isShow)
 	{
+		UnityEngine.Debug.Log("[UILayer] " + base.gameObject.name + " ShowLoadingScreen(" + isShow + ")");
 		_loadingScreen.SetActive(isShow);
 		_loadingScreenTitle.text = TextDefs.INTERSTITIAL_LOADING;
 	}

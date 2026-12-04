@@ -822,6 +822,7 @@ public class NetworkPlayerAPI : MonoBehaviour
 	{
 		if (NetworkTestDefs.DEBUG_PLAYER_API)
 		{
+			UnityEngine.Debug.Log("[NetPlayer] " + str);
 		}
 	}
 }

@@ -141,11 +141,13 @@ public class NetworkHTTP : MonoBehaviour
 	{
 		if (NetworkTestDefs.DEBUG_HTTP)
 		{
+			UnityEngine.Debug.Log("[NetHTTP] " + str);
 		}
 	}
 
 	protected void DebugLogWarning(string str)
 	{
+		UnityEngine.Debug.LogWarning("[NetHTTP] " + str);
 	}
 
 	private void DebugHTTPPendingRequests()

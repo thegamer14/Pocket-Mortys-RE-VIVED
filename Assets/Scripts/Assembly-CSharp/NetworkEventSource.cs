@@ -236,6 +236,7 @@ public class NetworkEventSource : MonoBehaviour
 	{
 		if (NetworkTestDefs.DEBUG_EVENT_SOURCE)
 		{
+			UnityEngine.Debug.Log("[NetES] " + str);
 		}
 	}
 

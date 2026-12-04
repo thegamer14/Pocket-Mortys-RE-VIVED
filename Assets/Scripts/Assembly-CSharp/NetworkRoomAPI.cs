@@ -588,6 +588,7 @@ public class NetworkRoomAPI : MonoBehaviour
 	{
 		if (NetworkTestDefs.DEBUG_ROOM_API)
 		{
+			UnityEngine.Debug.Log("[NetRoom] " + str);
 		}
 	}
 }

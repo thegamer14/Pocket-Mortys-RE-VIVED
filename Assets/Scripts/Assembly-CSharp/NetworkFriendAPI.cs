@@ -374,6 +374,7 @@ public class NetworkFriendAPI : MonoBehaviour
 	{
 		if (NetworkTestDefs.DEBUG_FRIEND_API)
 		{
+			UnityEngine.Debug.Log("[NetFriend] " + str);
 		}
 	}
 }

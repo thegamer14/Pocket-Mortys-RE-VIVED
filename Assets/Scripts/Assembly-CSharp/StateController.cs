@@ -244,6 +244,7 @@ public class StateController : MonoBehaviour
 
 	private IEnumerator SetCurrentCo(StateBase stateIn, TransInfo transitionOutInfo, TransInfo transitionInInfo, eStateAction stateAction)
 	{
+		UnityEngine.Debug.Log("[States] SetCurrentCo enter: " + stateIn.GetType().Name + " action=" + stateAction);
 		if (stateIn.IsActive() && stateAction == eStateAction.ADD_CURRENT_TO_CACHE)
 		{
 			if (!TestDefs.DEBUG_STATE_CONTROLLER)
@@ -278,6 +279,7 @@ public class StateController : MonoBehaviour
 			_uiLayerToState[uiLayerIndex].Key.gameObject.SetActive(true);
 			if (stateIn.showLoadingScreen)
 			{
+				UnityEngine.Debug.Log("[States] showing loading screen for " + stateIn.GetType().Name + " on layer " + (_uiLayerToState.Count - 1));
 				_uiLayerToState[_uiLayerToState.Count - 1].Key.ShowLoadingScreen(true);
 			}
 		}
@@ -288,6 +290,7 @@ public class StateController : MonoBehaviour
 		yield return new WaitForEndOfFrame();
 		if (_statesWaitingToActivate.Contains(stateIn))
 		{
+			UnityEngine.Debug.Log("[States] SetCurrentCo activate: " + stateIn.GetType().Name + " uiLayerIndex=" + uiLayerIndex + " layerCount=" + _uiLayerToState.Count);
 			_currentState = stateIn;
 			if (stateIn.status == eStateStatus.CACHED)
 			{
@@ -297,6 +300,7 @@ public class StateController : MonoBehaviour
 			{
 				if (!string.IsNullOrEmpty(_states[stateIn]))
 				{
+					UnityEngine.Debug.Log("[States] SwitchScenes: " + _states[stateIn]);
 					yield return StartCoroutine(SwitchScenes(_states[stateIn]));
 				}
 				_uiLayerToState[uiLayerIndex].Key.Reset();
@@ -304,8 +308,9 @@ public class StateController : MonoBehaviour
 			}
 			_statesWaitingToActivate.Remove(stateIn);
 		}
-		else if (!TestDefs.DEBUG_STATE_CONTROLLER)
+		else
 		{
+			UnityEngine.Debug.LogWarning("[States] SetCurrentCo ORPHANED: " + stateIn.GetType().Name + " was removed from _statesWaitingToActivate during transition (action=" + stateAction + ") - skipping activation, loading screen may stay up!");
 		}
 		if (_statesWaitingToActivate.Count == 0)
 		{
@@ -374,6 +379,7 @@ public class StateController : MonoBehaviour
 
 	private IEnumerator DeactivateAllCo(StateBase stateIn, TransInfo transitionOutInfo)
 	{
+		UnityEngine.Debug.Log("[States] DeactivateAllCo enter: clearing waiting lists, new=" + stateIn.GetType().Name + " current=" + ((_currentState != null) ? _currentState.GetType().Name : "null"));
 		if (TestDefs.DEBUG_STATE_CONTROLLER && !(_currentState == null))
 		{
 			_currentState.GetType().ToString();
@@ -419,10 +425,21 @@ public class StateController : MonoBehaviour
 				_statesWaitingToDeactivate.Add(state);
 			}
 			state.Deactivate(transitionOutInfo);
+			int waitFrames = 0;
 			while (_statesWaitingToDeactivate.Count > 0)
 			{
+				waitFrames++;
+				if (waitFrames == 60)
+				{
+					UnityEngine.Debug.LogWarning("[States] DeactivateCo still waiting after 60 frames for " + state.GetType().Name + " (status=" + state.status + ") - transition-out may be stuck!");
+				}
+				if (waitFrames % 300 == 0)
+				{
+					UnityEngine.Debug.LogWarning("[States] DeactivateCo STILL waiting after " + waitFrames + " frames for " + state.GetType().Name + " - possible deadlock in transition-out!");
+				}
 				yield return null;
 			}
+			UnityEngine.Debug.Log("[States] DeactivateCo done waiting for " + state.GetType().Name + " after " + waitFrames + " frames");
 		}
 	}
 
