@@ -333,6 +333,13 @@ public class NetworkRoomAPI : MonoBehaviour
 
 	private MPOpponentData UpdateWildMortyFromDict(Dictionary<string, object> wildMortyDict, bool clearItems = false, bool clearMorties = false)
 	{
+		// Adaptation: legacy event_queue rows can lack "wild_morty_id" (the server's own
+		// room snapshot filter skips them, so join-room never returns them either).
+		// Skip such rows instead of throwing KeyNotFoundException.
+		if (wildMortyDict == null || !wildMortyDict.ContainsKey("wild_morty_id"))
+		{
+			return null;
+		}
 		string wildMortyId = Convert.ToString(wildMortyDict["wild_morty_id"]);
 		wildMortyDict.Add("player_id", wildMortyId);
 		wildMortyDict.Remove("wild_morty_id");
@@ -366,6 +373,11 @@ public class NetworkRoomAPI : MonoBehaviour
 
 	private MPOpponentData RemoveWildMortyFromDict(Dictionary<string, object> wildMortyDict)
 	{
+		// Adaptation: see UpdateWildMortyFromDict - rows without an id were never added.
+		if (wildMortyDict == null || !wildMortyDict.ContainsKey("wild_morty_id"))
+		{
+			return null;
+		}
 		string wildMortyId = Convert.ToString(wildMortyDict["wild_morty_id"]);
 		MPOpponentData mPOpponentData = wildMorties.FirstOrDefault((MPOpponentData e) => e.netId == wildMortyId);
 		if (mPOpponentData != null)
@@ -510,7 +522,7 @@ public class NetworkRoomAPI : MonoBehaviour
 			return;
 		}
 		MPOpponentData wildMortyData = UpdateWildMortyFromDict(wildMortyDict);
-		if (this.WildMortyAddedEvent != null)
+		if (wildMortyData != null && this.WildMortyAddedEvent != null)
 		{
 			this.WildMortyAddedEvent(wildMortyData);
 		}
@@ -528,7 +540,7 @@ public class NetworkRoomAPI : MonoBehaviour
 			return;
 		}
 		MPOpponentData wildMortyData = RemoveWildMortyFromDict(wildMortyDict);
-		if (this.WildMortyRemovedEvent != null)
+		if (wildMortyData != null && this.WildMortyRemovedEvent != null)
 		{
 			this.WildMortyRemovedEvent(wildMortyData);
 		}
@@ -546,7 +558,7 @@ public class NetworkRoomAPI : MonoBehaviour
 			return;
 		}
 		MPOpponentData wildMortyData = UpdateWildMortyFromDict(wildMortyDict);
-		if (this.WildMortyStateChangedEvent != null)
+		if (wildMortyData != null && this.WildMortyStateChangedEvent != null)
 		{
 			this.WildMortyStateChangedEvent(wildMortyData);
 		}
